@@ -44,6 +44,7 @@ button{font-family:inherit}
 
 @media (prefers-reduced-motion: reduce){
   html{scroll-behavior:auto}
+  *:not(.logo-track)
   *{animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important;}
 }
 
@@ -189,16 +190,17 @@ button{font-family:inherit}
 /* ============ TRUSTED BRAND LOGOS ============ */
 
 .trusted {
-  margin-top: 25px;
+  margin-top: 20px;
   width: 100%;
   max-width: 100%;
   min-width: 0;
   overflow: hidden;
+  margin-bottom: 0;
 }
 
 .trusted .eyebrow {
   display: block;
-  margin-bottom: 18px;
+  margin-bottom: 8px;
 }
 
 .logo-marquee {
@@ -494,19 +496,19 @@ section{padding-block:25px}
 @media (max-width: 800px) {
 
 .hero-inner {
-  position: relative;
-  display: flex;
-  flex-wrap: nowrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 50px;
-  padding-block: 20px;
-}
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap; /* allows clean stacking */
+    gap: 16px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
 
-.hero-copy {
-  flex: 1 1 0;
-  min-width: 0;
-}
+  .hero-copy {
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+  }
 
   .hero-sub {
     margin-inline: auto;
@@ -516,13 +518,13 @@ section{padding-block:25px}
     justify-content: center;
   }
 
-.trusted {
-  margin-top: 36px;
-  width: 100%;
-  max-width: 520px;
-  min-width: 0;
-  overflow: hidden;
-}
+  .trusted {
+    width: 100%;
+    max-width: 100%;
+    margin-top: 20px;
+	margin-bottom: 0;
+    text-align: center;
+  }
 
   .logo-marquee {
   width: 100%;
@@ -547,32 +549,22 @@ section{padding-block:25px}
   }
 
 .hero-portrait {
-  position: relative;
-  flex: 0 0 380px;
-  width: 380px;
-  max-width: 100%;
-}
-
-  .badge {
-    font-size: 11.5px;
-    padding: 8px 10px;
+    width: 100%;
+    max-width: 330px;
+    margin-inline: auto;
+    flex: 0 0 auto;
+	margin-top: -150px;
   }
 
-  .badge-1 {
-    left: -2%;
+.badge {
+    font-size: 11px;
+    padding: 6px 10px;
   }
 
-  .badge-2 {
-    right: -2%;
-  }
-
-  .badge-3 {
-    left: -4%;
-  }
-
-  .badge-4 {
-    right: -2%;
-  }
+.badge-1 { left: -2%; top: 5%; }
+  .badge-2 { right: -2%; top: 18%; }
+  .badge-3 { left: -2%; bottom: 28%; }
+  .badge-4 { right: -2%; bottom: 5%; }
 
   .stats-grid {
     grid-template-columns: repeat(3, 1fr);
