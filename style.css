@@ -216,7 +216,7 @@ button{font-family:inherit}
   align-items: center;
   width: max-content;
   max-width: none;
-  gap: 55px;
+  gap: 10px;
 
   animation: logoScroll 35s linear infinite;
   will-change: transform;
