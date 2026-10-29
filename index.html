@@ -312,40 +312,62 @@
       </ul>
     </div>
 
-    <form class="contact-form" id="growthForm" action="https://formspree.io/f/xojggbdl" method="POST">
-      <div class="form-row">
-        <div class="field">
-          <label for="fullName">Full Name</label>
-          <input type="text" id="fullName" name="fullName" placeholder="Full Name" required>
-        </div>
-        <div class="field">
-          <label for="workEmail">Work Email</label>
-          <input type="email" id="workEmail" name="workEmail" placeholder="Work Email" required>
-        </div>
-      </div>
-      <div class="form-row">
-        <div class="field">
-          <label for="company">Company / Brand</label>
-          <input type="text" id="company" name="company" placeholder="Company / Brand" required>
-        </div>
-        <div class="field">
-          <label for="adSpend">Monthly Ad Spend</label>
-          <select id="adSpend" name="adSpend" required>
-            <option value="" disabled selected>Monthly Ad Spend</option>
-            <option value="<1L">Under ₹1L</option>
-            <option value="1L-5L">₹1L – ₹5L</option>
-            <option value="5L-20L">₹5L – ₹20L</option>
-            <option value="20L+">₹20L+</option>
-          </select>
-        </div>
-      </div>
-      <div class="field">
-        <label for="website">Website (if any)</label>
-        <input type="text" id="website" name="website" placeholder="Website (if any)">
-      </div>
-      <button type="submit" class="btn btn-primary btn-block">Book My Free Growth Audit <span aria-hidden="true">→</span></button>
-      <p class="form-status" id="formStatus" role="status"></p>
-    </form>
+    
+<form class="contact-form" id="growthForm" action="https://formspree.io/f/xojggbdl" method="POST">
+  <div class="form-row">
+    <div class="field">
+      <label for="fullName">Full Name</label>
+      <input type="text" id="fullName" name="fullName" placeholder="Full Name" required>
+    </div>
+    <div class="field">
+      <label for="workEmail">Work Email</label>
+      <input type="email" id="workEmail" name="workEmail" placeholder="Work Email" required>
+    </div>
+  </div>
+
+  <div class="form-row">
+    <div class="field">
+      <label for="whatsappNumber">WhatsApp Number</label>
+      <input
+        type="tel"
+        id="whatsappNumber"
+        name="whatsappNumber"
+        placeholder="WhatsApp Number"
+        autocomplete="tel"
+        pattern="[0-9+() -]{7,20}"
+        title="Enter a valid WhatsApp number"
+        required
+      >
+    </div>
+    <div class="field">
+      <label for="company">Company / Brand</label>
+      <input type="text" id="company" name="company" placeholder="Company / Brand" required>
+    </div>
+  </div>
+
+  <div class="form-row">
+    <div class="field">
+      <label for="adSpend">Monthly Ad Spend</label>
+      <select id="adSpend" name="adSpend" required>
+        <option value="" disabled selected>Monthly Ad Spend</option>
+        <option value="&lt;1L">Under ₹1L</option>
+        <option value="1L-5L">₹1L – ₹5L</option>
+        <option value="5L-20L">₹5L – ₹20L</option>
+        <option value="20L+">₹20L+</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="website">Website (if any)</label>
+      <input type="text" id="website" name="website" placeholder="Website (if any)">
+    </div>
+  </div>
+
+  <button type="submit" class="btn btn-primary btn-block">
+    Book My Free Growth Audit <span aria-hidden="true">→</span>
+  </button>
+  <p class="form-status" id="formStatus" role="status"></p>
+</form>
+
   </div>
 </section>
 
